@@ -1,0 +1,346 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: CEIT-SCR: Seamless Customer Registration 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/vitaliihura/codeelysiumit-seamless-customer-registration\n"
+"POT-Creation-Date: 2025-08-09 18:55+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: ceit-scr\n"
+"\n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: Loco https://localise.biz/"
+
+#: codeelysiumit-seamless-customer-registration.php:185
+msgid "(optional)"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:388
+#: codeelysiumit-seamless-customer-registration.php:796
+msgid "A user with this email already exists. Try another email or sign in."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:716
+msgid ""
+"A user with this email already exists. Try signing in or use another email."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:400
+#: codeelysiumit-seamless-customer-registration.php:730
+#: codeelysiumit-seamless-customer-registration.php:808
+msgid ""
+"A user with this phone number already exists. Try signing in or use another "
+"number."
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"Adds custom registration and login for WordPress and WooCommerce: pop-up and "
+"shortcode auth forms, plus optional user registration during checkout. Uses "
+"the core WP user system, supports localization (i18n), accessibility best "
+"practices, and SEO-friendly markup. Requires WooCommerce."
+msgstr ""
+
+#: templates/login-register-popup.php:14
+msgid "Authentication dialog"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:270
+#: templates/login-register-popup.php:18
+msgid "Authentication tabs"
+msgstr ""
+
+#. Name of the plugin
+msgid "CEIT-SCR: Seamless Customer Registration (for WP + WooCommerce)"
+msgstr ""
+
+#: templates/login-register-popup.php:16
+msgid "Close"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:325
+#: codeelysiumit-seamless-customer-registration.php:626
+#: templates/login-register-popup.php:72
+msgid "Confirm password"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:315
+#: codeelysiumit-seamless-customer-registration.php:651
+#: templates/login-register-popup.php:62
+msgid "Email"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:317
+#: templates/login-register-popup.php:64
+msgid "Enter email"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:284
+#: templates/login-register-popup.php:31
+msgid "Enter email, phone or username"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:289
+#: templates/login-register-popup.php:36
+msgid "Enter password"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:298
+#: templates/login-register-popup.php:45
+msgid "Forgot password?"
+msgstr ""
+
+#. URI of the plugin
+#. Author URI of the plugin
+msgid "https://github.com/vitaliihura/codeelysiumit-seamless-customer-registration"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:247
+#: codeelysiumit-seamless-customer-registration.php:248
+msgid "Log out"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:322
+#: templates/login-register-popup.php:69
+msgid "Minimum 6 characters"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:245
+msgid "My account"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:244
+msgid "Open My Account page"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:216
+msgid "Open the My Account page to sign in"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:287
+#: codeelysiumit-seamless-customer-registration.php:320
+#: codeelysiumit-seamless-customer-registration.php:619
+#: templates/login-register-popup.php:34 templates/login-register-popup.php:67
+msgid "Password"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:377
+#: codeelysiumit-seamless-customer-registration.php:704
+msgid "Password must be at least 6 characters long for security."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:785
+msgid "Password must be at least 6 characters long."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:791
+msgid "Passwords do not match."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:383
+#: codeelysiumit-seamless-customer-registration.php:710
+msgid "Passwords do not match. Please check your entry."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:310
+#: templates/login-register-popup.php:57
+msgid "Phone number"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:708
+msgid "Please confirm the password for registration."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:381
+#: codeelysiumit-seamless-customer-registration.php:789
+msgid "Please confirm the password."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:679
+msgid "Please enter a full phone number in the format +38 (0XX) XXX-XX-XXX"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:702
+msgid "Please enter a password for registration."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:375
+#: codeelysiumit-seamless-customer-registration.php:755
+#: codeelysiumit-seamless-customer-registration.php:783
+msgid "Please enter a password."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:358
+#: codeelysiumit-seamless-customer-registration.php:668
+#: codeelysiumit-seamless-customer-registration.php:766
+msgid "Please enter a phone number."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:694
+msgid "Please enter a valid email address for registration."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:370
+#: codeelysiumit-seamless-customer-registration.php:778
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:692
+msgid "Please enter an email address for registration."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:368
+#: codeelysiumit-seamless-customer-registration.php:776
+msgid "Please enter an email address."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:751
+msgid "Please enter email, phone or username."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:272
+#: codeelysiumit-seamless-customer-registration.php:329
+#: templates/login-register-popup.php:20 templates/login-register-popup.php:76
+msgid "Register"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:611
+msgid ""
+"Register me on the site <span style=\"display: block; padding: 0 0 0 24px; "
+"font-size: 12px;\">(view order history, get discounts)</span>"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:293
+#: templates/login-register-popup.php:40
+msgid "Remember me"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:327
+#: templates/login-register-popup.php:74
+msgid "Repeat password"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:186
+msgid "required"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:204
+#: codeelysiumit-seamless-customer-registration.php:271
+#: codeelysiumit-seamless-customer-registration.php:295
+#: templates/login-register-popup.php:19 templates/login-register-popup.php:42
+msgid "Sign in"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:362
+#: codeelysiumit-seamless-customer-registration.php:673
+#: codeelysiumit-seamless-customer-registration.php:770
+msgid "The phone number must be in the format +38 (0XX) XXX-XX-XXX"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:420
+#: codeelysiumit-seamless-customer-registration.php:886
+#, php-format
+msgid "User %s"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:816
+msgid "Validation passed successfully."
+msgstr ""
+
+#. Author of the plugin
+msgid "Vitalii Hura"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:241
+msgid "Welcome"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:282
+#: templates/login-register-popup.php:29
+msgid "Your phone or email"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:183
+msgid "✅ Copied!"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:171
+#: codeelysiumit-seamless-customer-registration.php:430
+msgid "✅ Registration successful! Welcome!"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:170
+#: codeelysiumit-seamless-customer-registration.php:533
+msgid "✅ Sign-in successful! Welcome back!"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:548
+msgid "✅ You have been logged out. See you soon!"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:176
+msgid "❌ A user with this email already exists. Try another email or sign in."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:177
+msgid ""
+"❌ A user with this phone number already exists. Try signing in or use "
+"another number."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:184
+msgid "❌ Copy error"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:172
+msgid "❌ Error"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:175
+#: codeelysiumit-seamless-customer-registration.php:525
+msgid "❌ Incorrect password. Please try again."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:520
+msgid ""
+"❌ No user found with those credentials. Check your email, phone, or username."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:174
+msgid "❌ No user found with those credentials. Check your input."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:179
+msgid "❌ Password must be at least 6 characters long for security."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:178
+msgid "❌ Passwords do not match. Please check your entry."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:180
+msgid "❌ Please enter a valid email address."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:181
+msgid "❌ Please enter a valid phone number."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:450
+msgid "❌ Please fill in all fields to sign in."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:173
+msgid "❌ Please fill in all required fields."
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:182
+msgid "❌ The phone number must be in the format +38 (0XX) XXX-XX-XXX"
+msgstr ""
+
+#: codeelysiumit-seamless-customer-registration.php:414
+msgid "❌ User creation error: "
+msgstr ""
